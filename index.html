@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Herói das Chamas - Casa Virtual</title>
+</head>
+<body>
+
+    <!-- TELA INICIAL -->
+    <section id="inicio">
+        <h1>🚒 Herói das Chamas</h1>
+        <p>Você é um bombeiro em uma missão de resgate! Explore os cômodos da casa para encontrar e salvar a pessoa presa no incêndio.</p>
+        <p><a href="#rua">▶ Iniciar Missão</a></p>
+    </section>
+
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+    <!-- RUA (Ponto de partida) -->
+    <section id="rua">
+        <h2>📍 Local atual: Rua (Frente da Casa)</h2>
+        <p>O fogo está se espalhando! Como você deseja entrar na casa?</p>
+        <ul>
+            <li><a href="#sala">Entrar pela porta principal (vai para a Sala)</a></li>
+            <li><a href="#quarto1">Entrar pela janela (vai para o Quarto da frente)</a></li>
+        </ul>
+    </section>
+
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+    <!-- SALA -->
+    <section id="sala">
+        <h2>📍 Local atual: Sala</h2>
+        <p>Muita fumaça por aqui, mas ninguém à vista. Para onde você vai?</p>
+        <ul>
+            <li><a href="#corredor">Seguir pelo corredor</a></li>
+            <li><a href="#quarto1">Abrir a porta à direita (Quarto da frente)</a></li>
+            <li><a href="#rua">Sair pela porta da frente (Voltar para a Rua)</a></li>
+        </ul>
+    </section>
+
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+    <!-- QUARTO 1 (Inferior direito no mapa) -->
+    <section id="quarto1">
+        <h2>📍 Local atual: Quarto da Frente</h2>
+        <p>Este quarto está vazio. O que deseja fazer?</p>
+        <ul>
+            <li><a href="#sala">Passar pela porta (ir para a Sala)</a></li>
+            <li><a href="#rua">Sair pela janela (voltar para a Rua)</a></li>
+        </ul>
+    </section>
+
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+    <!-- CORREDOR -->
+    <section id="corredor">
+        <h2>📍 Local atual: Corredor</h2>
+        <p>Você está em um corredor estreito que liga a frente aos fundos da casa.</p>
+        <ul>
+            <li><a href="#cozinha">Ir até o final do corredor (Cozinha)</a></li>
+            <li><a href="#sala">Voltar para a Sala</a></li>
+        </ul>
+    </section>
+
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+    <!-- COZINHA -->
+    <section id="cozinha">
+        <h2>📍 Local atual: Cozinha</h2>
+        <p>As chamas estão fortes perto do fogão, mas não há ninguém aqui. Há duas portas na cozinha:</p>
+        <ul>
+            <li><a href="#quarto2">Entrar na porta do meio</a></li>
+            <li><a href="#banheiro">Entrar na porta do canto direito</a></li>
+            <li><a href="#corredor">Voltar pelo corredor</a></li>
+        </ul>
+    </section>
+
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+    <!-- BANHEIRO -->
+    <section id="banheiro">
+        <h2>📍 Local atual: Banheiro</h2>
+        <p>O banheiro está vazio e não tem outra saída.</p>
+        <ul>
+            <li><a href="#cozinha">Voltar pela porta para a Cozinha</a></li>
+        </ul>
+    </section>
+
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+    <!-- QUARTO 2 (Destino final - marcado com X no mapa) -->
+    <section id="quarto2">
+        <h2>🎉 Missão Concluída com Sucesso!</h2>
+        <p><strong>Local atual: Quarto Central</strong></p>
+        <p>Você encontrou a pessoa protegida neste quarto e a retirou em segurança da casa em chamas!</p>
+        <p><a href="#inicio">🔄 Jogar novamente</a></p>
+    </section>
+
+</body>
+</html>
